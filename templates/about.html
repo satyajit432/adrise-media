@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - AdRize Media</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="AdRize Media" class="logo-img">
+                <h1>AdRize<span> Media</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About Us</a></li>
+                <li><a href="/services">Services</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>About AdRize Media</h2>
+            <p>India's Premier Digital Media Solutions Partner</p>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>Our Story</h2>
+                <p>Founded in 2025, AdRize Media emerged from a vision to revolutionize digital marketing in India. What started as a small team of passionate professionals has grown into a leading media and marketing agency serving clients across diverse industries.</p>
+                <p>We believe in the power of creativity combined with data-driven insights to create campaigns that truly resonate with Indian audiences across all regions and demographics.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="services" style="background-color: var(--light-bg);">
+        <div class="container">
+            <h2>Our Mission & Vision</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-target"></i>
+                    <h3>Our Mission</h3>
+                    <p>To empower Indian businesses with innovative digital media solutions that drive growth, enhance brand visibility, and create meaningful connections with their target audiences.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-eye"></i>
+                    <h3>Our Vision</h3>
+                    <p>To be the most trusted and innovative digital media partner for businesses across India, recognized for excellence, creativity, and delivering measurable results.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Our Values</h3>
+                    <p>Integrity, Innovation, Employee Excellence, Customer Obsession, and Social Responsibility guide every decision and action we take.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="about">
+        <div class="container">
+            <h2>Our Team</h2>
+            <p>With over 25 expert team members boasting combined experience of 15+ years in digital marketing and media, we bring diverse expertise to every project.</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <h3>25+</h3>
+                    <p>Team Members</p>
+                </div>
+                <div class="stat-item">
+                    <h3>15+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h3>500+</h3>
+                    <p>Successful Campaigns</p>
+                </div>
+                <div class="stat-item">
+                    <h3>99%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <h2>Why Choose AdRize Media?</h2>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Data-Driven Growth</h3>
+                    <p>We leverage analytics and market insights specific to India's diverse digital ecosystem</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-creativity"></i>
+                    </div>
+                    <h3>Creative Excellence</h3>
+                    <p>Award-winning campaigns that blend creativity with cultural relevance</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Cutting-Edge Technology</h3>
+                    <p>Latest tools and platforms to maximize your digital presence</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Pan-India Reach</h3>
+                    <p>Understanding of local markets combined with national and global expertise</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Let's Build Your Success Story</h2>
+            <p>Join hundreds of brands that have transformed their digital presence with AdRize Media</p>
+            <button class="cta-btn-large">Contact Us Today</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AdRize Media</h3>
+                    <p>Your trusted partner for digital marketing excellence in India.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/services">Services</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AdRize Media. All rights reserved. | Designed for India's Digital Future</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

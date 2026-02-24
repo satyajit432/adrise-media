@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - AdRize Media</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="AdRize Media" class="logo-img">
+                <h1>AdRize<span> Media</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About Us</a></li>
+                <li><a href="/services">Services</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Get In Touch</h2>
+            <p>Let's discuss how we can elevate your brand</p>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="about">
+        <div class="container">
+            <h2>Contact Information</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Our Location</h3>
+                    <p>
+                        plot no:1076/P,Beherasahi<br>
+                        Nayapalli, Bhubaneswar<br>
+                        India - 751012<br>
+                    </p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>
+                        +91-8908055775<br>
+                   Monday - Saturday: 9 AM - 6 PM IST
+                    </p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>
+                        sales@adrizemedia.com<br>
+                        <br>
+                        
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section style="padding: 80px 20px; background-color: var(--light-bg);">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 3rem; color: var(--secondary-color);">Send us a Message</h2>
+            <div style="max-width: 600px; margin: 0 auto;">
+                <form style="display: grid; gap: 1.5rem;">
+                    <div>
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-dark);">Name</label>
+                        <input type="text" placeholder="Your Name" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;">
+                    </div>
+                    <div>
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-dark);">Email</label>
+                        <input type="email" placeholder="your@email.com" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;">
+                    </div>
+                    <div>
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-dark);">Phone</label>
+                        <input type="tel" placeholder="+91-XXXXXXXXXX" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;">
+                    </div>
+                    <div>
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-dark);">Subject</label>
+                        <input type="text" placeholder="How can we help you?" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;">
+                    </div>
+                    <div>
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-dark);">Message</label>
+                        <textarea placeholder="Tell us more about your project..." style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem; min-height: 150px; resize: vertical;"></textarea>
+                    </div>
+                    <button type="submit" class="cta-btn-large" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Connect Section -->
+    <section class="services">
+        <div class="container">
+            <h2>Why Contact Us?</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-redo"></i>
+                    <h3>Quick Response</h3>
+                    <p>We typically respond to inquiries within 24 hours during business days.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Free Consultation</h3>
+                    <p>Get expert advice on how we can help your business grow with no obligation.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>Dedicated Support</h3>
+                    <p>Our team is here to answer all your questions and address your concerns.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-check"></i>
+                    <h3>Custom Solutions</h3>
+                    <p>We tailor our services to match your specific business needs and budget.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-globe"></i>
+                    <h3>Local Expertise</h3>
+                    <p>Deep understanding of Indian market dynamics and consumer behavior.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Proven Track Record</h3>
+                    <p>500+ satisfied clients trusting us with their digital media needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Transform Your Digital Presence?</h2>
+            <p>Don't hesitate to reach out. We'd love to hear from you!</p>
+            <button class="cta-btn-large">Call Us Now</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AdRize Media</h3>
+                    <p>Your trusted partner for digital marketing excellence in India.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/services">Services</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AdRize Media. All rights reserved. | Designed for India's Digital Future</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
